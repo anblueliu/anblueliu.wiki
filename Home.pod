@@ -1,0 +1,18 @@
+Welcome to the anblueliu wiki!
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title></title>
+	</head>
+	<body>
+		<script type="text/javascript">
+			function fn(n){
+				if(n<2)return n;
+				return n+fn(n-1);
+			}
+			var tt=fn(5)
+			alert(tt)
+		</script>
+	</body>
+</html>
